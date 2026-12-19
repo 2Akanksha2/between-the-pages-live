@@ -65,7 +65,7 @@ function placeholder(book) {
 }
 
 // Only display cover assets from this site's images directory.
-function cover(book) {
+function cover(book, inDialog = false) {
   if (!book.cover) return placeholder(book);
   const url = new URL(book.cover, document.baseURI);
   if (!url.href.startsWith(new URL("assets/images/", document.baseURI).href)) {
@@ -73,19 +73,26 @@ function cover(book) {
   }
   const image = new Image();
   image.alt = "";
-  image.loading = "lazy";
-  image.addEventListener("error", () => image.replaceWith(placeholder(book)), { once: true });
+  image.width = 484;
+  image.height = 726;
+  image.decoding = "async";
+  image.loading = inDialog ? "eager" : "lazy";
+  image.addEventListener("error", () => {
+    if (inDialog) image.remove();
+    else image.replaceWith(placeholder(book));
+  }, { once: true });
   image.src = url.href;
   return image;
 }
 
 function resourceList(resources) {
-  const list = document.createElement("ul");
+  const list = node("ul", "", "cluster");
   for (const resource of resources ?? []) {
     if (!resource.label || !URL.canParse(resource.url)) continue;
     const url = new URL(resource.url);
     if (url.protocol !== "https:" || url.username || url.password) continue;
-    const link = node("a", resource.label);
+    const link = node("a", resource.label, "button button--outline");
+    link.referrerPolicy = "no-referrer";
     link.href = url.href;
     const row = document.createElement("li");
     row.append(link);
@@ -98,6 +105,7 @@ function showBook(book, button) {
   opener = button;
   document.querySelector("#book-title").textContent = book.title;
   info.replaceChildren(node("p", book.author));
+  if (book.cover) info.append(cover(book, true));
   if (book.categories.size) info.append(node("p", [...book.categories.values()].join(" · "), "label"));
   const metadata = [...book.genres];
   if (book.approxPages) metadata.push(`About ${book.approxPages} pages`);
@@ -105,7 +113,19 @@ function showBook(book, button) {
   if (book.collection) info.append(node("p", "Reading collection · " + book.collection, "caption"));
   if (book.description) info.append(node("p", book.description));
   const links = resourceList(book.resources);
-  if (links.children.length) info.append(node("h3", "Reading resources"), links);
+  if (links.children.length) {
+    info.append(node("h3", "Reading resources"));
+    if (book.resources.some(r => r.label === "Read Online")) {
+      const provider = book.resources.some(r => r.url.startsWith("https://www.gutenberg.org/"))
+        ? "Project Gutenberg · Choose Read online on the book page."
+        : "Standard Ebooks.";
+      info.append(node("p", provider + " Check local copyright rules outside the US.", "caption"));
+    }
+    info.append(links);
+    if (book.resources.some(r => r.label === "Borrow Book")) {
+      info.append(node("p", "Borrow through Libby with a participating library card. Availability varies. Find a Copy searches WorldCat.", "caption"));
+    }
+  }
   dialog.showModal();
   dialog.scrollTop = 0;
 }

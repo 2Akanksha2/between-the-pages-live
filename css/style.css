@@ -264,6 +264,15 @@ body:has(> .site-header) {
 }
 .footer-row { padding-bottom: var(--space-6); }
 .footer-row .caption { margin-top: var(--space-2); }
+.developer-credit {
+  margin-top: var(--space-3);
+  color: var(--burgundy);
+  font: italic 400 .9375rem/1.6 var(--reading);
+}
+.developer-credit :is(span, a) {
+  font-weight: 600;
+  border-bottom: 1px solid var(--gold);
+}
 
 /* Match the navigation breakpoint in main.js. */
 @media (min-width: 68rem) {

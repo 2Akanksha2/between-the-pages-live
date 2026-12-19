@@ -112,6 +112,8 @@
 .jacket .cover-title { font: italic 600 13cqi/1.04 var(--display); }
 .jacket .cover-author { font: 500 6cqi/1.4 var(--reading); }
 .volume img {
+  display: block;
+  height: auto;
   width: min(100%, 17rem);
   aspect-ratio: 2 / 3;
   object-fit: contain;
@@ -137,5 +139,12 @@
 #details::backdrop { background: rgb(48 40 36 / 65%); }
 #details form { text-align: right; margin-bottom: var(--space-3); }
 #details h2 { font-size: clamp(2rem, 5vw, 3rem); }
-#book-info ul { padding-inline-start: var(--space-4); }
+#book-info ul { list-style: none; padding: 0; gap: var(--space-2); }
+#book-info .button { font-size: .875rem; }
+#book-info img {
+  width: min(100%, 10rem);
+  height: auto;
+  margin-inline: auto;
+  box-shadow: 2px 3px 0 var(--rule);
+}
 body:has(#details[open]) { overflow: hidden; }

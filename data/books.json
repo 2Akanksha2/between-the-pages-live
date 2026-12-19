@@ -12,7 +12,16 @@
     ],
     "cover": null,
     "description": "A Tokyo café offers a brief visit to the past. Four customers must decide what to say before their coffee cools.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/5253325/before-the-coffee-gets-cold"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Before%20the%20Coffee%20Gets%20Cold%22%20au%3A%22Toshikazu%20Kawaguchi%22"
+      }
+    ]
   },
   {
     "id": "days-at-the-morisaki-bookshop",
@@ -27,7 +36,16 @@
     ],
     "cover": null,
     "description": "After a painful breakup, Takako moves above her uncle’s secondhand bookshop and finds a new rhythm among its shelves.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/9191328/days-at-the-morisaki-bookshop"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Days%20at%20the%20Morisaki%20Bookshop%22%20au%3A%22Satoshi%20Yagisawa%22"
+      }
+    ]
   },
   {
     "id": "the-alchemist",
@@ -42,7 +60,16 @@
     ],
     "cover": null,
     "description": "A shepherd follows a recurring dream from Spain towards Egypt, learning to read the signs he meets along the way.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/77201/the-alchemist"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Alchemist%22%20au%3A%22Paulo%20Coelho%22"
+      }
+    ]
   },
   {
     "id": "the-little-prince",
@@ -57,7 +84,16 @@
     ],
     "cover": null,
     "description": "A pilot stranded in the desert meets a traveller from a tiny planet whose questions turn adult certainties upside down.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/2420572/the-little-prince"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Little%20Prince%22%20au%3A%22Antoine%20de%20Saint-Exup%C3%A9ry%22"
+      }
+    ]
   },
   {
     "id": "the-travelling-cat-chronicles",
@@ -74,7 +110,16 @@
     ],
     "cover": null,
     "description": "Nana the cat narrates a journey across Japan as his owner visits old friends in search of a new home for him.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/3911578/the-travelling-cat-chronicles"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Travelling%20Cat%20Chronicles%22%20au%3A%22Hiro%20Arikawa%22"
+      }
+    ]
   },
   {
     "id": "what-you-are-looking-for-is-in-the-library",
@@ -91,7 +136,16 @@
     ],
     "cover": null,
     "description": "A Tokyo librarian’s unexpected reading suggestions give five visitors a way to rethink their working lives.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/9582153/what-you-are-looking-for-is-in-the-library"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22What%20You%20Are%20Looking%20for%20Is%20in%20the%20Library%22%20au%3A%22Michiko%20Aoyama%22"
+      }
+    ]
   },
   {
     "id": "the-midnight-library",
@@ -108,7 +162,16 @@
     ],
     "cover": null,
     "description": "Nora can step into lives she might have lived, but each alternative changes the meaning of her regrets.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/5358229/the-midnight-library"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Midnight%20Library%22%20au%3A%22Matt%20Haig%22"
+      }
+    ]
   },
   {
     "id": "tuesdays-with-morrie",
@@ -125,7 +188,16 @@
     ],
     "cover": null,
     "description": "Albom returns to his former professor’s home for a series of Tuesday conversations about love, work and dying.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/148230/tuesdays-with-morrie"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Tuesdays%20with%20Morrie%22%20au%3A%22Mitch%20Albom%22"
+      }
+    ]
   },
   {
     "id": "the-five-people-you-meet-in-heaven",
@@ -142,7 +214,16 @@
     ],
     "cover": null,
     "description": "After a fatal accident, an amusement park worker meets five people who reveal the reach of his everyday decisions.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/55240/the-five-people-you-meet-in-heaven"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Five%20People%20You%20Meet%20in%20Heaven%22%20au%3A%22Mitch%20Albom%22"
+      }
+    ]
   },
   {
     "id": "normal-people",
@@ -159,7 +240,16 @@
     ],
     "cover": null,
     "description": "Marianne and Connell keep finding each other as school gives way to university and their social positions shift.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/4146808/normal-people"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Normal%20People%22%20au%3A%22Sally%20Rooney%22"
+      }
+    ]
   },
   {
     "id": "pride-and-prejudice",
@@ -174,9 +264,27 @@
     "genres": [
       "Novel of manners"
     ],
-    "cover": null,
+    "cover": "assets/images/covers/pride-and-prejudice.avif",
     "description": "Elizabeth Bennet tests her first impressions of Mr Darcy against the pressures of family, class and marriage.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Read Online",
+        "url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/text"
+      },
+      {
+        "label": "Download EPUB",
+        "url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/downloads/jane-austen_pride-and-prejudice.epub"
+      },
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/342834/pride-and-prejudice"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Pride%20and%20Prejudice%22%20au%3A%22Jane%20Austen%22"
+      }
+    ],
+    "editionUrl": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice"
   },
   {
     "id": "the-notebook",
@@ -193,7 +301,16 @@
     ],
     "cover": null,
     "description": "An old notebook preserves the story of Noah and Allie, whose summer romance is interrupted by years apart.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/372/the-notebook"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Notebook%22%20au%3A%22Nicholas%20Sparks%22"
+      }
+    ]
   },
   {
     "id": "little-women",
@@ -208,9 +325,27 @@
     "genres": [
       "Coming-of-age fiction"
     ],
-    "cover": null,
+    "cover": "assets/images/covers/little-women.avif",
     "description": "The four March sisters pursue very different ambitions while sharing the work of keeping their household together.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Read Online",
+        "url": "https://standardebooks.org/ebooks/louisa-may-alcott/little-women/text"
+      },
+      {
+        "label": "Download EPUB",
+        "url": "https://standardebooks.org/ebooks/louisa-may-alcott/little-women/downloads/louisa-may-alcott_little-women.epub"
+      },
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/342826/little-women"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Little%20Women%22%20au%3A%22Louisa%20May%20Alcott%22"
+      }
+    ],
+    "editionUrl": "https://standardebooks.org/ebooks/louisa-may-alcott/little-women"
   },
   {
     "id": "the-bell-jar",
@@ -227,7 +362,16 @@
     ],
     "cover": null,
     "description": "A coveted summer in New York sharpens Esther Greenwood’s sense of estrangement as her mental health deteriorates.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/10322147/the-bell-jar"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Bell%20Jar%22%20au%3A%22Sylvia%20Plath%22"
+      }
+    ]
   },
   {
     "id": "a-room-of-ones-own",
@@ -244,7 +388,16 @@
     ],
     "cover": null,
     "description": "Woolf asks what money, time and private space have to do with who gets to write and be remembered.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/2607335/a-room-of-ones-own"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22A%20Room%20of%20One%E2%80%99s%20Own%22%20au%3A%22Virginia%20Woolf%22"
+      }
+    ]
   },
   {
     "id": "circe",
@@ -261,7 +414,16 @@
     ],
     "cover": null,
     "description": "Exiled to an island, Circe learns the possibilities of witchcraft and recounts familiar Greek myths from her own shore.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/3390977/circe"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Circe%22%20au%3A%22Madeline%20Miller%22"
+      }
+    ]
   },
   {
     "id": "the-hobbit",
@@ -278,7 +440,16 @@
     ],
     "cover": null,
     "description": "Bilbo Baggins leaves a comfortable home to help a company of dwarves recover treasure guarded by a dragon.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/235104/the-hobbit"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Hobbit%22%20au%3A%22J.%20R.%20R.%20Tolkien%22"
+      }
+    ]
   },
   {
     "id": "the-ocean-at-the-end-of-the-lane",
@@ -295,7 +466,16 @@
     ],
     "cover": null,
     "description": "A return to a childhood haunt brings back memories of a mysterious family and a pond that might be an ocean.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/1085401/the-ocean-at-the-end-of-the-lane"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Ocean%20at%20the%20End%20of%20the%20Lane%22%20au%3A%22Neil%20Gaiman%22"
+      }
+    ]
   },
   {
     "id": "flowers-for-algernon",
@@ -312,7 +492,16 @@
     ],
     "cover": null,
     "description": "Charlie’s progress reports trace the changing effects of an experiment first performed on a mouse named Algernon.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/573541/flowers-for-algernon"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Flowers%20for%20Algernon%22%20au%3A%22Daniel%20Keyes%22"
+      }
+    ]
   },
   {
     "id": "the-silent-patient",
@@ -329,7 +518,16 @@
     ],
     "cover": null,
     "description": "A psychotherapist becomes intent on uncovering why a painter stopped speaking after her husband’s death.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/4991165/the-silent-patient"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Silent%20Patient%22%20au%3A%22Alex%20Michaelides%22"
+      }
+    ]
   },
   {
     "id": "the-stranger",
@@ -346,7 +544,16 @@
     ],
     "cover": null,
     "description": "On trial for a killing, Meursault discovers how much the court cares about his behaviour at his mother’s funeral.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/10083748/the-stranger"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Stranger%22%20au%3A%22Albert%20Camus%22"
+      }
+    ]
   },
   {
     "id": "the-book-thief",
@@ -363,7 +570,16 @@
     ],
     "cover": null,
     "description": "In Nazi Germany, Liesel collects stolen books and shares stories with the people sheltering around her.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/2617502/the-book-thief"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Book%20Thief%22%20au%3A%22Markus%20Zusak%22"
+      }
+    ]
   },
   {
     "id": "the-kite-runner",
@@ -380,7 +596,16 @@
     ],
     "cover": null,
     "description": "An Afghan writer living in California is called back to the consequences of a childhood betrayal in Kabul.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/204519/the-kite-runner"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Kite%20Runner%22%20au%3A%22Khaled%20Hosseini%22"
+      }
+    ]
   },
   {
     "id": "the-nightingale",
@@ -397,7 +622,16 @@
     ],
     "cover": null,
     "description": "Two sisters in occupied France take different risks to protect others during the Second World War.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/2583125/the-nightingale"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Nightingale%22%20au%3A%22Kristin%20Hannah%22"
+      }
+    ]
   },
   {
     "id": "the-beach",
@@ -414,7 +648,16 @@
     ],
     "cover": null,
     "description": "A traveller follows a map to an isolated Thai beach where a secret community guards its idea of paradise.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/1172998/the-beach"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Beach%22%20au%3A%22Alex%20Garland%22"
+      }
+    ]
   },
   {
     "id": "into-the-wild",
@@ -431,7 +674,16 @@
     ],
     "cover": null,
     "description": "Krakauer retraces Christopher McCandless’s travels and investigates the choices that led him into the Alaskan wilderness.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/728187/into-the-wild"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Into%20the%20Wild%22%20au%3A%22Jon%20Krakauer%22"
+      }
+    ]
   },
   {
     "id": "around-the-world-in-eighty-days",
@@ -446,9 +698,27 @@
     "genres": [
       "Adventure fiction"
     ],
-    "cover": null,
+    "cover": "assets/images/covers/around-the-world-in-eighty-days.avif",
     "description": "Phileas Fogg stakes a fortune on a timetable and sets off with Passepartout to circle the globe.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Read Online",
+        "url": "https://standardebooks.org/ebooks/jules-verne/around-the-world-in-eighty-days/george-makepeace-towle/text"
+      },
+      {
+        "label": "Download EPUB",
+        "url": "https://standardebooks.org/ebooks/jules-verne/around-the-world-in-eighty-days/george-makepeace-towle/downloads/jules-verne_around-the-world-in-eighty-days_george-makepeace-towle.epub"
+      },
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/284717/around-the-world-in-eighty-days"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Around%20the%20World%20in%20Eighty%20Days%22%20au%3A%22Jules%20Verne%22"
+      }
+    ],
+    "editionUrl": "https://standardebooks.org/ebooks/jules-verne/around-the-world-in-eighty-days/george-makepeace-towle"
   },
   {
     "id": "educated",
@@ -465,7 +735,16 @@
     ],
     "cover": null,
     "description": "Westover recounts the distance between her isolated Idaho upbringing and the classrooms where she began to question family history.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/3326757/educated"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Educated%22%20au%3A%22Tara%20Westover%22"
+      }
+    ]
   },
   {
     "id": "when-breath-becomes-air",
@@ -482,7 +761,16 @@
     ],
     "cover": null,
     "description": "A neurosurgeon facing lung cancer writes about the shift from treating patients to deciding how to spend his own remaining time.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/2474464/when-breath-becomes-air"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22When%20Breath%20Becomes%20Air%22%20au%3A%22Paul%20Kalanithi%22"
+      }
+    ]
   },
   {
     "id": "becoming",
@@ -499,7 +787,16 @@
     ],
     "cover": null,
     "description": "Obama traces the choices that carried her from Chicago’s South Side through law, family life and the White House.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/3859391/becoming"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Becoming%22%20au%3A%22Michelle%20Obama%22"
+      }
+    ]
   },
   {
     "id": "jane-eyre",
@@ -514,9 +811,27 @@
     "genres": [
       "Gothic fiction"
     ],
-    "cover": null,
+    "cover": "assets/images/covers/jane-eyre.avif",
     "description": "A governess’s attachment to Thornfield Hall and its owner tests the independence she fought to gain.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Read Online",
+        "url": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre/text"
+      },
+      {
+        "label": "Download EPUB",
+        "url": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre/downloads/charlotte-bronte_jane-eyre.epub"
+      },
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/3148517/jane-eyre"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Jane%20Eyre%22%20au%3A%22Charlotte%20Bront%C3%AB%22"
+      }
+    ],
+    "editionUrl": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre"
   },
   {
     "id": "the-great-gatsby",
@@ -531,9 +846,27 @@
     "genres": [
       "Literary fiction"
     ],
-    "cover": null,
+    "cover": "assets/images/covers/the-great-gatsby.avif",
     "description": "Nick Carraway watches his neighbour build a dazzling social world around the hope of recovering a lost relationship.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Read Online",
+        "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/the-great-gatsby/text"
+      },
+      {
+        "label": "Download EPUB",
+        "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/the-great-gatsby/downloads/f-scott-fitzgerald_the-great-gatsby.epub"
+      },
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/5170506/the-great-gatsby"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Great%20Gatsby%22%20au%3A%22F.%20Scott%20Fitzgerald%22"
+      }
+    ],
+    "editionUrl": "https://standardebooks.org/ebooks/f-scott-fitzgerald/the-great-gatsby"
   },
   {
     "id": "the-picture-of-dorian-gray",
@@ -548,9 +881,27 @@
     "genres": [
       "Gothic fiction"
     ],
-    "cover": null,
+    "cover": "assets/images/covers/the-picture-of-dorian-gray.avif",
     "description": "Dorian remains outwardly young while a hidden portrait bears the marks of his choices.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Read Online",
+        "url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/text"
+      },
+      {
+        "label": "Download EPUB",
+        "url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/downloads/oscar-wilde_the-picture-of-dorian-gray.epub"
+      },
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/11761272/the-picture-of-dorian-gray"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Picture%20of%20Dorian%20Gray%22%20au%3A%22Oscar%20Wilde%22"
+      }
+    ],
+    "editionUrl": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray"
   },
   {
     "id": "white-nights",
@@ -567,7 +918,20 @@
     ],
     "cover": null,
     "description": "A lonely dreamer meets a young woman on a St Petersburg bridge and imagines a future over four nights.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Read Online",
+        "url": "https://www.gutenberg.org/ebooks/36034"
+      },
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/12609038/white-nights"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22White%20Nights%22%20au%3A%22Fyodor%20Dostoevsky%22"
+      }
+    ]
   },
   {
     "id": "the-metamorphosis",
@@ -584,7 +948,20 @@
     ],
     "cover": null,
     "description": "Gregor Samsa wakes transformed into a strange creature, leaving his family to reconsider their dependence on him.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Read Online",
+        "url": "https://www.gutenberg.org/ebooks/5200"
+      },
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/2841381/the-metamorphosis"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Metamorphosis%22%20au%3A%22Franz%20Kafka%22"
+      }
+    ]
   },
   {
     "id": "animal-farm",
@@ -601,7 +978,16 @@
     ],
     "cover": null,
     "description": "The animals overthrow their farmer, only to watch their new leaders rewrite the rules of equality.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/9925520/animal-farm"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Animal%20Farm%22%20au%3A%22George%20Orwell%22"
+      }
+    ]
   },
   {
     "id": "and-then-there-were-none",
@@ -618,7 +1004,16 @@
     ],
     "cover": null,
     "description": "Ten strangers arrive on an island where a recorded accusation turns a private gathering into a deadly puzzle.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/55676/and-then-there-were-none"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22And%20Then%20There%20Were%20None%22%20au%3A%22Agatha%20Christie%22"
+      }
+    ]
   },
   {
     "id": "rebecca",
@@ -635,7 +1030,16 @@
     ],
     "cover": null,
     "description": "A young bride arrives at Manderley to find that her husband’s first wife still sets the terms of household life.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/11735261/rebecca"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Rebecca%22%20au%3A%22Daphne%20du%20Maurier%22"
+      }
+    ]
   },
   {
     "id": "dracula",
@@ -650,9 +1054,27 @@
     "genres": [
       "Gothic horror"
     ],
-    "cover": null,
+    "cover": "assets/images/covers/dracula.avif",
     "description": "Letters, diaries and other records piece together a group’s pursuit of a vampire from Transylvania.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Read Online",
+        "url": "https://standardebooks.org/ebooks/bram-stoker/dracula/text"
+      },
+      {
+        "label": "Download EPUB",
+        "url": "https://standardebooks.org/ebooks/bram-stoker/dracula/downloads/bram-stoker_dracula.epub"
+      },
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/2360/dracula"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Dracula%22%20au%3A%22Bram%20Stoker%22"
+      }
+    ],
+    "editionUrl": "https://standardebooks.org/ebooks/bram-stoker/dracula"
   },
   {
     "id": "the-murder-of-roger-ackroyd",
@@ -667,9 +1089,27 @@
     "genres": [
       "Mystery"
     ],
-    "cover": null,
+    "cover": "assets/images/covers/the-murder-of-roger-ackroyd.avif",
     "description": "A village doctor chronicles Hercule Poirot’s investigation into the murder of a wealthy neighbour.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Read Online",
+        "url": "https://standardebooks.org/ebooks/agatha-christie/the-murder-of-roger-ackroyd/text"
+      },
+      {
+        "label": "Download EPUB",
+        "url": "https://standardebooks.org/ebooks/agatha-christie/the-murder-of-roger-ackroyd/downloads/agatha-christie_the-murder-of-roger-ackroyd.epub"
+      },
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/12542604/the-murder-of-roger-ackroyd"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Murder%20of%20Roger%20Ackroyd%22%20au%3A%22Agatha%20Christie%22"
+      }
+    ],
+    "editionUrl": "https://standardebooks.org/ebooks/agatha-christie/the-murder-of-roger-ackroyd"
   },
   {
     "id": "the-guest-list",
@@ -686,7 +1126,16 @@
     ],
     "cover": null,
     "description": "A wedding on a remote Irish island brings old grievances into the open as the guests face a death.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/4884323/the-guest-list"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Guest%20List%22%20au%3A%22Lucy%20Foley%22"
+      }
+    ]
   },
   {
     "id": "the-vegetarian",
@@ -703,7 +1152,16 @@
     ],
     "cover": null,
     "description": "Yeong-hye’s decision to stop eating meat exposes the demands her family places on her body and choices.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/2074482/the-vegetarian"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Vegetarian%22%20au%3A%22Han%20Kang%22"
+      }
+    ]
   },
   {
     "id": "the-white-tiger",
@@ -720,7 +1178,16 @@
     ],
     "cover": null,
     "description": "In letters to a visiting dignitary, Balram describes the cost of his rise from village poverty to business ownership.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/2526569/the-white-tiger"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20White%20Tiger%22%20au%3A%22Aravind%20Adiga%22"
+      }
+    ]
   },
   {
     "id": "being-mortal",
@@ -737,7 +1204,16 @@
     ],
     "cover": null,
     "description": "Gawande examines how families and clinicians can make room for a person’s priorities as independence declines.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/863504/being-mortal"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22Being%20Mortal%22%20au%3A%22Atul%20Gawande%22"
+      }
+    ]
   },
   {
     "id": "the-death-of-ivan-ilyich",
@@ -754,6 +1230,19 @@
     ],
     "cover": null,
     "description": "A judge facing a terminal illness begins to question the standards by which he measured a successful life.",
-    "resources": []
+    "resources": [
+      {
+        "label": "Read Online",
+        "url": "https://standardebooks.org/ebooks/leo-tolstoy/short-fiction/various-translators/text/the-death-of-ivan-ilyitch"
+      },
+      {
+        "label": "Borrow Book",
+        "url": "https://www.overdrive.com/media/44501/the-death-of-ivan-ilyich"
+      },
+      {
+        "label": "Find a Copy",
+        "url": "https://search.worldcat.org/search?q=ti%3A%22The%20Death%20of%20Ivan%20Ilyich%22%20au%3A%22Leo%20Tolstoy%22"
+      }
+    ]
   }
 ]
