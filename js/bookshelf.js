@@ -25,7 +25,7 @@ function normalize(value) {
 }
 
 async function collection(name) {
-  const response = await fetch(`data/${name}.json?v=v1.2.0-preview`);
+  const response = await fetch(`data/${name}.json?v=v1.2.1-preview`);
   if (!response.ok) throw new Error(name);
   const rows = await response.json();
   if (!Array.isArray(rows)) throw new TypeError(name);

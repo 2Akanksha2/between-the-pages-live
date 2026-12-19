@@ -50,7 +50,7 @@ function contactLink(key, label, drawing, href) {
 async function loadCommunityLinks() {
   const invitation = document.getElementById("invitation");
   try {
-    const response = await fetch("data/site.json?v=v1.2.0-preview");
+    const response = await fetch("data/site.json?v=v1.2.1-preview");
     if (!response.ok) throw new Error("Site settings unavailable");
     const { links } = await response.json();
     const actions = [];

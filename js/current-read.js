@@ -9,7 +9,7 @@ function element(tag, text, className = "") {
 }
 
 async function readData(name) {
-  const response = await fetch(`data/${name}.json?v=v1.2.0-preview`);
+  const response = await fetch(`data/${name}.json?v=v1.2.1-preview`);
   if (!response.ok) throw new Error(name);
   const data = await response.json();
   if (!Array.isArray(data)) throw new TypeError(name);

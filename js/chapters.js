@@ -161,7 +161,7 @@ async function loadJournal() {
     journalStatus.classList.add("loading");
     journalStatus.textContent = "Loading the reading journal…";
     const [chapters, books] = await Promise.all(["chapters", "books"].map(async name => {
-      const response = await fetch(`data/${name}.json?v=v1.2.0-preview`);
+      const response = await fetch(`data/${name}.json?v=v1.2.1-preview`);
       if (!response.ok) throw new Error(name);
       return response.json();
     }));
