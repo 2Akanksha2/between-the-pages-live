@@ -1,6 +1,7 @@
 const filters = document.querySelector("#catalogue");
 const query = document.querySelector("#query");
 const genre = document.querySelector("#genre");
+const availability = document.querySelector("#availability");
 const order = document.querySelector("#sort");
 const result = document.querySelector("#result");
 const clearFilters = document.querySelector("#clear");
@@ -24,7 +25,7 @@ function normalize(value) {
 }
 
 async function collection(name) {
-  const response = await fetch(`data/${name}.json`);
+  const response = await fetch(`data/${name}.json?v=v1.2.0-preview`);
   if (!response.ok) throw new Error(name);
   const rows = await response.json();
   if (!Array.isArray(rows)) throw new TypeError(name);
@@ -43,8 +44,15 @@ function indexBooks(books, chapters) {
     if (book.recommended === true) {
       categories.set("recommended", book.curatedBy === "founder" ? "Founder’s recommendation" : "Recommendation");
     }
+    const resources = (book.resources ?? []).filter(resource => {
+      if (!resource.label || !URL.canParse(resource.url)) return false;
+      const url = new URL(resource.url);
+      return url.protocol === "https:" && !url.username && !url.password;
+    });
+    // The data validator ties each free EPUB to its Standard Ebooks edition.
+    const options = new Set(resources.map(resource => resource.label));
     byId.set(book.id, {
-      ...book, categories,
+      ...book, categories, resources, options,
       genres: book.genres ?? [],
       search: normalize(book.title + " " + book.author)
     });
@@ -54,9 +62,9 @@ function indexBooks(books, chapters) {
 
 function placeholder(book) {
   const leaf = node("span", "", "jacket");
-  leaf.setAttribute("aria-hidden", "true");
+  leaf.setAttribute("role", "img");
+  leaf.setAttribute("aria-label", "Club-designed typographic jacket");
   leaf.append(
-    node("span", "TITLE PLACEHOLDER", "edition"),
     node("span", "✦", "ornament"),
     node("span", book.title, "cover-title"),
     node("span", book.author, "cover-author")
@@ -72,28 +80,24 @@ function cover(book, inDialog = false) {
     return placeholder(book);
   }
   const image = new Image();
-  image.alt = "";
+  image.alt = inDialog ? "Standard Ebooks cover for " + book.title : "";
   image.width = 484;
   image.height = 726;
   image.decoding = "async";
   image.loading = inDialog ? "eager" : "lazy";
   image.addEventListener("error", () => {
-    if (inDialog) image.remove();
-    else image.replaceWith(placeholder(book));
+    image.replaceWith(placeholder(book));
   }, { once: true });
   image.src = url.href;
   return image;
 }
 
 function resourceList(resources) {
-  const list = node("ul", "", "cluster");
-  for (const resource of resources ?? []) {
-    if (!resource.label || !URL.canParse(resource.url)) continue;
-    const url = new URL(resource.url);
-    if (url.protocol !== "https:" || url.username || url.password) continue;
-    const link = node("a", resource.label, "button button--outline");
+  const list = document.createElement("ul");
+  for (const resource of resources) {
+    const link = node("a", resource.label, list.children.length ? "button button--outline" : "button");
     link.referrerPolicy = "no-referrer";
-    link.href = url.href;
+    link.href = resource.url;
     const row = document.createElement("li");
     row.append(link);
     list.append(row);
@@ -105,27 +109,25 @@ function showBook(book, button) {
   opener = button;
   document.querySelector("#book-title").textContent = book.title;
   info.replaceChildren(node("p", book.author));
-  if (book.cover) info.append(cover(book, true));
-  if (book.categories.size) info.append(node("p", [...book.categories.values()].join(" · "), "label"));
-  const metadata = [...book.genres];
-  if (book.approxPages) metadata.push(`About ${book.approxPages} pages`);
-  if (metadata.length) info.append(node("p", metadata.join(" · ")));
-  if (book.collection) info.append(node("p", "Reading collection · " + book.collection, "caption"));
-  if (book.description) info.append(node("p", book.description));
+  document.querySelector("#book-cover").replaceChildren(cover(book, true));
   const links = resourceList(book.resources);
   if (links.children.length) {
-    info.append(node("h3", "Reading resources"));
-    if (book.resources.some(r => r.label === "Read Online")) {
+    info.append(node("h3", "Reading options"), links);
+    if (book.options.has("Read Online")) {
       const provider = book.resources.some(r => r.url.startsWith("https://www.gutenberg.org/"))
         ? "Project Gutenberg · Choose Read online on the book page."
         : "Standard Ebooks.";
       info.append(node("p", provider + " Check local copyright rules outside the US.", "caption"));
     }
-    info.append(links);
-    if (book.resources.some(r => r.label === "Borrow Book")) {
+    if (book.options.has("Borrow Book")) {
       info.append(node("p", "Borrow through Libby with a participating library card. Availability varies. Find a Copy searches WorldCat.", "caption"));
     }
   }
+  if (book.description) info.append(node("p", book.description));
+  const metadata = [...book.categories.values(), ...book.genres];
+  if (book.approxPages) metadata.push(`About ${book.approxPages} pages`);
+  if (book.collection) metadata.push("Reading collection · " + book.collection);
+  if (metadata.length) info.append(node("p", metadata.join(" · "), "caption"));
   dialog.showModal();
   dialog.scrollTop = 0;
 }
@@ -159,6 +161,10 @@ function volume(book) {
   if (book.categories.size) {
     button.append(node("span", [...book.categories.values()].join(" · "), "caption"));
   }
+  const actions = node("span", "", "book-actions");
+  actions.append(node("span", "View Book & Reading Options", "book-prompt"));
+  if (book.options.has("Download EPUB")) actions.append(node("span", "Free EPUB", "epub-mark"));
+  button.append(actions);
   button.addEventListener("click", () => showBook(book, button));
   item.append(button);
   return item;
@@ -169,6 +175,7 @@ function refresh() {
   const category = filters.elements.category.value;
   const matches = catalogue.filter(book =>
     book.search.includes(phrase) &&
+    (!availability.value || book.options.has(availability.value)) &&
     (category === "all" || book.categories.has(category)) &&
     (!genre.value || book.genres.includes(genre.value) || genre.value === "collection:" + book.collection)
   );

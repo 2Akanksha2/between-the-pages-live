@@ -204,7 +204,7 @@ body:has(> .site-header) {
   z-index: 1;
 }
 .skip-link:not(:focus) { transform: translateY(-200%); }
-.masthead, .footer-row {
+.masthead {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -262,7 +262,64 @@ body:has(> .site-header) {
   font-weight: 600;
   text-decoration: underline 2px;
 }
-.footer-row { padding-bottom: var(--space-6); }
+.footer-row {
+  display: grid;
+  align-items: start;
+  padding-block: var(--space-4) var(--space-6);
+  gap: var(--space-5);
+}
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .75rem;
+}
+.footer-brand img { flex: none; }
+.footer-heading {
+  font: 600 1.55rem/1.2 var(--display);
+  color: var(--burgundy);
+  margin-bottom: var(--space-2);
+}
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-2);
+}
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.contact-links .button { padding-inline: 1rem; margin-bottom: var(--space-2); }
+.footer-links a, .contact-links a:not(.button) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  width: fit-content;
+  font: 500 var(--small)/1.5 var(--ui);
+  color: var(--burgundy);
+  text-decoration-color: var(--gold);
+  text-underline-offset: .25em;
+}
+.contact-links a, #invitation a { gap: .6rem; }
+.contact-links svg, #invitation svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (min-width: 40rem) {
+  .footer-row { grid-template-columns: 1fr 1fr; }
+  .footer-row > :first-child { grid-column: 1 / -1; }
+  #contact .contact-links { flex-direction: row; flex-wrap: wrap; gap: var(--space-3); }
+}
+@media (min-width: 60rem) {
+  .footer-row { grid-template-columns: 1.3fr 1.2fr 1fr; }
+  .footer-row > :first-child { grid-column: auto; }
+}
 .footer-row .caption { margin-top: var(--space-2); }
 .developer-credit {
   margin-top: var(--space-3);

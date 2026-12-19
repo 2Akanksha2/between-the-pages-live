@@ -38,10 +38,10 @@
   }
   </script>
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/logos/btp-brandmark.svg">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/info.css">
-  <script src="js/main.js" defer blocking="render"></script>
-  <script src="js/join.js" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=v1.2.0-preview">
+  <link rel="stylesheet" href="css/info.css?v=v1.2.0-preview">
+  <script src="js/main.js?v=v1.2.0-preview" defer blocking="render"></script>
+  <script src="js/join.js?v=v1.2.0-preview" defer></script>
 </head>
 <body>
   <a class="skip-link button" href="#main">Skip to content</a>
@@ -71,7 +71,7 @@
       <p class="label">Join Us</p>
       <h1>Your next chapter <em>begins here.</em></h1>
       <p class="lede">A few pages between classes or a whole book in a weekend. Your reading pace is yours.</p>
-      <a class="button button--outline" href="#telegram">Check membership status</a>
+      <a class="button button--outline" href="#contact">Check membership status</a>
     </section>
     <div class="divider" aria-hidden="true">✦</div>
 
@@ -92,7 +92,7 @@
     <section class="folio">
       <h2>How to Join</h2>
       <ol class="steps">
-        <li><h3>Join the Telegram community</h3>Once the invitation is available, use the <a href="#telegram">membership link below</a> for club updates and discussions.</li>
+        <li><h3>Join the Telegram community</h3>Check <a href="#contact">Let's Connect</a> for the membership invitation.</li>
         <li><h3>Choose the monthly read</h3>Look through the nominations and vote in the Telegram poll.</li>
         <li><h3>Read and connect at your own pace</h3>Bring a passage to a gathering, share a thought in the chat or simply listen.</li>
       </ol>
@@ -139,17 +139,14 @@
       </div>
     </section>
 
-    <section id="telegram" tabindex="-1" class="endpaper stack">
-      <h2>Our Telegram <em>community</em></h2>
-      <p>Join the conversation, vote on books and follow gathering updates.</p>
-      <p id="telegram-link" role="status">The Telegram invitation is pending.</p>
-    </section>
-
-    <section class="folio">
-      <h2>Share Feedback</h2>
+    <section id="contact" class="folio" tabindex="-1">
+      <h2>Let's Connect</h2>
       <div class="stack">
-        <p>What would make it easier for you to take part?</p>
-        <p id="feedback-link" role="status">The Google Forms feedback link is pending.</p>
+        <p>Have a question about membership or a suggestion for our next gathering?</p>
+        <p id="telegram" tabindex="-1">Telegram is where we vote on books, share updates and discuss each monthly read.</p>
+        <div class="contact-links" data-contacts role="status">
+          <p>Club contact details are pending.</p>
+        </div>
       </div>
     </section>
   </main>
@@ -159,14 +156,30 @@
       <div class="divider" aria-hidden="true">✦</div>
       <div class="footer-row">
         <div>
-          <p class="wordmark">Between <em>the Pages</em></p>
+          <a class="wordmark footer-brand" href="index.html">
+            <img src="assets/logos/btp-brandmark.svg" alt="" width="44" height="44">
+            <span>Between <em>the Pages</em></span>
+          </a>
           <p class="caption">Beyond textbooks, into stories.</p>
           <p class="developer-credit">Designed &amp; Developed by <span>Akanksha Negi</span></p>
         </div>
-        <div class="cluster">
-          <a class="button button--outline" href="about.html">About</a>
-          <a class="button" href="join.html">Join Us</a>
-        </div>
+        <nav aria-label="Footer">
+          <h2 class="footer-heading">Explore</h2>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="current-read.html">Current Read</a>
+            <a href="bookshelf.html">Bookshelf</a>
+            <a href="chapters.html">Our Chapters</a>
+            <a href="join.html">Join Us</a>
+          </div>
+        </nav>
+        <section>
+          <h2 class="footer-heading">Connect</h2>
+          <div class="contact-links" data-contacts>
+            <a href="join.html#contact">Let's Connect</a>
+          </div>
+        </section>
       </div>
     </div>
   </footer>

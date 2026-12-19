@@ -38,13 +38,14 @@
     "url": "https://2akanksha2.github.io/between-the-pages-live/current-read.html"
   }
   </script>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/home.css">
-  <link rel="stylesheet" href="css/info.css">
-  <link rel="stylesheet" href="css/month-colours.css">
-  <link rel="stylesheet" href="css/current-read.css">
-  <script src="js/main.js" defer blocking="render"></script>
-  <script src="js/current-read.js" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=v1.2.0-preview">
+  <link rel="stylesheet" href="css/home.css?v=v1.2.0-preview">
+  <link rel="stylesheet" href="css/info.css?v=v1.2.0-preview">
+  <link rel="stylesheet" href="css/month-colours.css?v=v1.2.0-preview">
+  <link rel="stylesheet" href="css/current-read.css?v=v1.2.0-preview">
+  <script src="js/main.js?v=v1.2.0-preview" defer blocking="render"></script>
+  <script src="js/current-read.js?v=v1.2.0-preview" defer></script>
+  <script src="js/join.js?v=v1.2.0-preview" defer></script>
 </head>
 <body>
   <a class="skip-link button" href="#main">Skip to content</a>
@@ -207,14 +208,30 @@
       <div class="divider" aria-hidden="true">✦</div>
       <div class="footer-row">
         <div>
-          <p class="wordmark">Between <em>the Pages</em></p>
+          <a class="wordmark footer-brand" href="index.html">
+            <img src="assets/logos/btp-brandmark.svg" alt="" width="44" height="44">
+            <span>Between <em>the Pages</em></span>
+          </a>
           <p class="caption">Beyond textbooks, into stories.</p>
           <p class="developer-credit">Designed &amp; Developed by <span>Akanksha Negi</span></p>
         </div>
-        <div class="cluster">
-          <a class="button button--outline" href="about.html">About</a>
-          <a class="button" href="join.html">Join Us</a>
-        </div>
+        <nav aria-label="Footer">
+          <h2 class="footer-heading">Explore</h2>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="current-read.html">Current Read</a>
+            <a href="bookshelf.html">Bookshelf</a>
+            <a href="chapters.html">Our Chapters</a>
+            <a href="join.html">Join Us</a>
+          </div>
+        </nav>
+        <section>
+          <h2 class="footer-heading">Connect</h2>
+          <div class="contact-links" data-contacts>
+            <a href="join.html#contact">Let's Connect</a>
+          </div>
+        </section>
       </div>
     </div>
   </footer>

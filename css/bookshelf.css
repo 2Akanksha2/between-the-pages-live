@@ -83,9 +83,28 @@
 }
 .volume:hover .book-name { text-decoration: underline 1px; text-underline-offset: .12em; }
 .volume .caption { margin-top: var(--space-2); }
+.volume .book-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: var(--space-3);
+  color: var(--burgundy);
+}
+.book-prompt {
+  font: italic 500 .9375rem/1.5 var(--reading);
+  text-decoration: underline 1px var(--gold);
+  text-underline-offset: .25em;
+}
+.volume:is(:hover, :focus-visible) .book-prompt { text-decoration-color: currentColor; }
+.epub-mark {
+  border: 1px solid var(--gold);
+  padding: .15rem .45rem;
+  font: 600 .75rem/1.4 var(--ui);
+}
 
 /* A club-designed title leaf, visibly distinguished from publisher artwork. */
-.volume .jacket {
+.jacket {
   display: flex;
   flex-direction: column;
   justify-content: space-evenly;
@@ -107,7 +126,6 @@
   background: var(--paper);
 }
 .jacket > span { width: 78%; text-wrap: balance; }
-.jacket .edition { font: 600 var(--label)/1.4 var(--ui); letter-spacing: .08em; }
 .jacket .ornament { color: var(--gold); }
 .jacket .cover-title { font: italic 600 13cqi/1.04 var(--display); }
 .jacket .cover-author { font: 500 6cqi/1.4 var(--reading); }
@@ -119,8 +137,11 @@
   object-fit: contain;
   margin: 0 auto var(--space-4);
 }
-@media (min-width: 44rem) {
-  .controls { grid-template-columns: 2fr 1.25fr 1fr; }
+@media (min-width: 36rem) {
+  .controls { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 62rem) {
+  .controls { grid-template-columns: 2fr 1.3fr 1.25fr 1fr; }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .volume :is(.jacket, img) { transition: transform var(--transition); }
@@ -128,23 +149,44 @@
 }
 
 #details {
-  width: min(92%, 36rem);
-  max-height: 85vh;
-  padding: clamp(1.25rem, 4vw, 3rem);
+  width: min(94%, 55rem);
+  max-height: 92vh;
+  max-height: 92dvh;
+  padding: clamp(.875rem, 2.5vw, 1.75rem);
   border: 4px double var(--gold);
   color: var(--ink);
   background: var(--paper);
   overflow-wrap: anywhere;
 }
 #details::backdrop { background: rgb(48 40 36 / 65%); }
-#details form { text-align: right; margin-bottom: var(--space-3); }
-#details h2 { font-size: clamp(2rem, 5vw, 3rem); }
-#book-info ul { list-style: none; padding: 0; gap: var(--space-2); }
-#book-info .button { font-size: .875rem; }
-#book-info img {
-  width: min(100%, 10rem);
+#details form { text-align: right; margin-bottom: var(--space-2); }
+#details h2 { font-size: clamp(1.85rem, 4vw, 2.65rem); }
+.book-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+#book-cover { width: min(100%, 7rem); margin-inline: auto; }
+#book-cover .jacket { margin: 0; }
+#book-cover img {
+  display: block;
+  width: 100%;
   height: auto;
-  margin-inline: auto;
   box-shadow: 2px 3px 0 var(--rule);
+}
+#book-info > * { margin-block: var(--space-2) 0; }
+#book-info h3 { font-size: 1.55rem; margin-top: var(--space-3); }
+#book-info ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: var(--space-2);
+  list-style: none;
+  padding: 0;
+}
+#book-info .button { width: 100%; padding: .6rem .35rem; font-size: .875rem; }
+@media (min-width: 44rem) {
+  .book-layout { grid-template-columns: 32% minmax(0, 1fr); gap: var(--space-5); }
+  #book-cover { width: 100%; }
+  #book-info ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 body:has(#details[open]) { overflow: hidden; }

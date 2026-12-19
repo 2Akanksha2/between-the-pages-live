@@ -5,7 +5,7 @@ if (location.protocol !== "file:") {
 }
 
 async function records(name) {
-  const response = await fetch(`data/${name}.json`);
+  const response = await fetch(`data/${name}.json?v=v1.2.0-preview`);
   if (!response.ok) throw new Error(`Could not load ${name}`);
   const rows = await response.json();
   if (!Array.isArray(rows)) throw new TypeError("Expected a collection");

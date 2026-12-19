@@ -9,10 +9,10 @@ function element(tag, text, className = "") {
 }
 
 async function readData(name) {
-  const response = await fetch(`data/${name}.json`);
+  const response = await fetch(`data/${name}.json?v=v1.2.0-preview`);
   if (!response.ok) throw new Error(name);
   const data = await response.json();
-  if (name !== "site" && !Array.isArray(data)) throw new TypeError(name);
+  if (!Array.isArray(data)) throw new TypeError(name);
   return data;
 }
 
@@ -85,17 +85,6 @@ function themes([rows, chapters, books]) {
     });
 }
 
-function votingLink(site) {
-  const value = site.links?.telegram;
-  if (!value) return [];
-  const url = new URL(value);
-  if (url.protocol !== "https:" || !["t.me", "telegram.me"].includes(url.hostname) ||
-      url.username || url.password || url.pathname.length < 2) return [];
-  const link = element("a", "Open Telegram", "button");
-  link.href = url.href;
-  return [link];
-}
-
 if (location.protocol === "file:") {
   // Use the existing chronological HTML preview when local JSON fetches are blocked.
   const shelf = document.querySelector("#themes");
@@ -116,6 +105,4 @@ if (location.protocol === "file:") {
     "The first book has not yet been selected.", "The selection could not be verified. Please try again later.");
   render("themes", Promise.all([readData("calendar"), chapters, books.catch(() => [])]), themes,
     "The calendar is pending.", "The calendar is temporarily unavailable.");
-  render("invitation", readData("site"), votingLink,
-    "The Telegram invitation is pending.", "The Telegram invitation could not be loaded.");
 }
