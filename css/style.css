@@ -1,0 +1,279 @@
+/* Local variable fonts. Each family includes its OFL in assets/fonts. */
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/cormorantgaramond/CormorantGaramond.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/cormorantgaramond/CormorantGaramond-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("../assets/fonts/lora/Lora.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("../assets/fonts/lora/Lora-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../assets/fonts/montserrat/Montserrat.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../assets/fonts/montserrat/Montserrat-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Foundations */
+:root {
+  --ivory: #f6f0e6;
+  --burgundy: #7b343d;
+  --gold: #c5a77d;
+  --wine: #501117;
+  --ink: #302824;
+  --muted: #66554a;
+  --paper: #fffaf2;
+  --rule: #d9c8af;
+
+  --display: "Cormorant Garamond", "Times New Roman", Georgia, serif;
+  --reading: "Lora", Georgia, serif;
+  --ui: "Montserrat", Arial, sans-serif;
+  --label: .75rem;
+  --small: .875rem;
+  --body: clamp(1rem, .95rem + .22vw, 1.125rem);
+  --subhead: clamp(1.625rem, 1.3rem + 1vw, 2.125rem);
+  --heading: clamp(2.25rem, 1.7rem + 2vw, 3.5rem);
+  --title: clamp(3rem, 1.6rem + 6vw, 7rem);
+
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 5rem;
+  --gutter: clamp(1rem, 5vw, 5rem);
+  --section-gap: var(--space-6);
+  --container: 72rem;
+  --measure: 65ch;
+  --transition: 160ms ease-out;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font: 400 var(--body)/1.75 var(--reading);
+  overflow-wrap: anywhere;
+}
+img { display: block; max-width: 100%; height: auto; }
+:where(h1,h2,h3,p,figure,blockquote) { margin: 0; }
+:where(h1,h2,h3,.section-heading) {
+  color: var(--burgundy);
+  font: 600 var(--subhead)/1.12 var(--display);
+  text-wrap: balance;
+}
+h1 { font-size: var(--title); line-height: .98; letter-spacing: -.035em; }
+h2, .section-heading { font-size: var(--heading); }
+.label {
+  font: 600 var(--label)/1.6 var(--ui);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--burgundy);
+}
+.caption { font: 500 var(--small)/1.6 var(--ui); color: var(--muted); }
+
+/* Layout primitives. Start stacked, then open up at 48rem and 68rem. */
+.container { width: min(var(--container), 100% - 2 * var(--gutter)); margin-inline: auto; }
+.prose { max-width: var(--measure); }
+.stack > * + * { margin-block-start: var(--space-3); }
+.cluster { display: flex; gap: var(--space-3); align-items: center; flex-wrap: wrap; }
+.columns { display: grid; gap: var(--space-4); }
+@media (min-width: 48rem) {
+  .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 68rem) {
+  :root { --section-gap: var(--space-7); }
+  .columns { gap: var(--space-6); }
+}
+
+/* Controls */
+a {
+  color: var(--burgundy);
+  text-underline-offset: .22em;
+  text-decoration-thickness: 1px;
+  transition: color var(--transition);
+}
+a:hover { color: var(--wine); text-decoration-thickness: 2px; }
+:focus-visible {
+  outline: 3px solid var(--wine);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 7px var(--paper);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.875rem;
+  padding: .8rem 1.5rem;
+  border: 1px solid var(--burgundy);
+  border-radius: 2px;
+  background: var(--burgundy);
+  color: var(--paper);
+  font: 600 var(--small)/1.4 var(--ui);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--transition), color var(--transition);
+}
+.button--outline { color: var(--burgundy); background: transparent; }
+.button:hover { background: var(--wine); color: var(--paper); }
+.button:disabled {
+  color: var(--muted);
+  background: var(--ivory);
+  border-color: var(--rule);
+  cursor: not-allowed;
+}
+
+/* Bookbinding details */
+.frame { border: 4px double var(--gold); padding: var(--space-5); }
+.divider { display: flex; align-items: center; gap: var(--space-3); color: var(--gold); }
+.divider::before, .divider::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid currentColor;
+}
+.card {
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--burgundy);
+}
+.card--cover {
+  background: var(--wine);
+  color: var(--ivory);
+  border: 1px solid var(--gold);
+  outline: 1px solid var(--gold);
+  outline-offset: -.5rem;
+}
+.card--cover :is(h2,h3,.section-heading,a,.caption) { color: inherit; }
+.card--cover .label { color: var(--gold); }
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --transition: 0s; }
+}
+
+/* Shared page shell. Keep the footer at the foot of short pages. */
+body:has(> .site-header) {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+.site-header { border-bottom: 1px solid var(--gold); }
+.site-header + main {
+  flex: 1;
+  padding-block: var(--section-gap);
+}
+.skip-link {
+  position: absolute;
+  inset: 1rem auto auto 1rem;
+  z-index: 1;
+}
+.skip-link:not(:focus) { transform: translateY(-200%); }
+.masthead, .footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-block: var(--space-4);
+}
+.wordmark {
+  color: var(--burgundy);
+  font: 600 clamp(1.45rem, 1.1rem + 1.2vw, 2rem)/1.15 var(--display);
+  letter-spacing: -.025em;
+  text-decoration: none;
+}
+.masthead .wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+}
+.masthead .wordmark img {
+  width: clamp(32px, 5vw, 36px);
+  flex-shrink: 0;
+}
+@media (max-width: 22rem) {
+  .masthead { gap: var(--space-2); }
+  .masthead .menu-toggle { padding-inline: var(--space-2); }
+}
+.menu-toggle { padding-inline: var(--space-3); }
+/* .button uses inline-flex, so explicitly respect the HTML hidden state. */
+.menu-toggle[hidden] { display: none; }
+#primary-nav { width: 100%; }
+.nav-list {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: var(--space-1);
+}
+.nav-list a:not(.button) {
+  display: flex;
+  align-items: center;
+  min-height: 2.875rem;
+  color: var(--ink);
+  font: 500 var(--small)/1.5 var(--ui);
+  text-decoration: none;
+}
+.nav-list a:not(.button):is(:hover, [aria-current]) { color: var(--burgundy); }
+.nav-list a[aria-current] {
+  text-decoration: underline;
+  text-underline-offset: .4em;
+  text-decoration-thickness: 2px;
+}
+.nav-list a:not(.button)[aria-current] {
+  font-weight: 600;
+  text-decoration: underline 2px;
+}
+.footer-row { padding-bottom: var(--space-6); }
+.footer-row .caption { margin-top: var(--space-2); }
+
+/* Match the navigation breakpoint in main.js. */
+@media (min-width: 68rem) {
+  .masthead .wordmark { gap: .75rem; }
+  .masthead .wordmark img { width: 44px; }
+  #primary-nav { width: auto; }
+  .nav-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-4);
+  }
+}

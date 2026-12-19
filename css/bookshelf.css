@@ -1,0 +1,141 @@
+/* Keep the footer below the initial viewport while the collection loads. */
+#main:has(#catalogue.loading) { min-height: 100svh; }
+/* Lay out the actual controls without exposing them before data is ready. */
+#catalogue.loading[hidden] { display: block; visibility: hidden; }
+.shelf-intro {
+  text-align: center;
+  text-wrap: balance;
+  margin-bottom: var(--space-5);
+}
+.shelf-intro h1 { font-size: clamp(2.65rem, 1.6rem + 5vw, 6rem); }
+.controls {
+  display: grid;
+  gap: var(--space-3);
+  margin-block: var(--space-4);
+}
+.controls label, .categories label, #clear {
+  font: 600 var(--small)/1.5 var(--ui);
+  color: var(--burgundy);
+}
+.controls label { min-width: 0; }
+.controls :is(input, select) {
+  display: block;
+  width: 100%;
+  margin-top: var(--space-2);
+  padding: .75rem;
+  font: 400 1rem/1.4 var(--reading);
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--muted);
+  border-radius: 2px;
+}
+.controls input::placeholder { color: var(--muted); }
+.categories {
+  margin: 0;
+  padding: 0 0 var(--space-2);
+  min-width: 0;
+  border: 0;
+  border-bottom: 1px solid var(--gold);
+}
+.categories legend { padding: 0; }
+.categories .cluster { gap: 0 var(--space-4); }
+.categories label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  cursor: pointer;
+}
+.categories input {
+  margin: 0;
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--burgundy);
+}
+.categories label:has(:checked) { text-decoration: underline; text-underline-offset: .35em; }
+.shelf-status { justify-content: space-between; margin-block: var(--space-3); }
+#clear, .volume {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+#clear { min-height: 44px; text-decoration: underline; text-underline-offset: .25em; }
+#volumes {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  list-style: none;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: var(--space-6) var(--space-5);
+}
+.volume {
+  width: 100%;
+  text-align: left;
+  color: var(--ink);
+  font: inherit;
+}
+.volume > span { display: block; }
+.volume .book-name {
+  font: 600 var(--subhead)/1.05 var(--display);
+  color: var(--burgundy);
+  margin-block: var(--space-2);
+}
+.volume:hover .book-name { text-decoration: underline 1px; text-underline-offset: .12em; }
+.volume .caption { margin-top: var(--space-2); }
+
+/* A club-designed title leaf, visibly distinguished from publisher artwork. */
+.volume .jacket {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  container-type: inline-size;
+  aspect-ratio: 2 / 3;
+  width: min(100%, 17rem);
+  margin: 0 auto var(--space-4);
+  color: var(--ivory);
+  background: var(--wine);
+  outline: 1px solid var(--gold);
+  outline-offset: -.75rem;
+  border-left: .4rem solid var(--burgundy);
+  box-shadow: 2px 3px 0 var(--rule);
+  text-align: center;
+}
+#volumes li:nth-child(even) .jacket {
+  color: var(--burgundy);
+  background: var(--paper);
+}
+.jacket > span { width: 78%; text-wrap: balance; }
+.jacket .edition { font: 600 var(--label)/1.4 var(--ui); letter-spacing: .08em; }
+.jacket .ornament { color: var(--gold); }
+.jacket .cover-title { font: italic 600 13cqi/1.04 var(--display); }
+.jacket .cover-author { font: 500 6cqi/1.4 var(--reading); }
+.volume img {
+  width: min(100%, 17rem);
+  aspect-ratio: 2 / 3;
+  object-fit: contain;
+  margin: 0 auto var(--space-4);
+}
+@media (min-width: 44rem) {
+  .controls { grid-template-columns: 2fr 1.25fr 1fr; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .volume :is(.jacket, img) { transition: transform var(--transition); }
+  .volume:hover :is(.jacket, img) { transform: translateY(-.35rem) rotate(-1deg); }
+}
+
+#details {
+  width: min(92%, 36rem);
+  max-height: 85vh;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border: 4px double var(--gold);
+  color: var(--ink);
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+#details::backdrop { background: rgb(48 40 36 / 65%); }
+#details form { text-align: right; margin-bottom: var(--space-3); }
+#details h2 { font-size: clamp(2rem, 5vw, 3rem); }
+#book-info ul { padding-inline-start: var(--space-4); }
+body:has(#details[open]) { overflow: hidden; }

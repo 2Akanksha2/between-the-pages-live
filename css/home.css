@@ -1,0 +1,165 @@
+/* The title page and the facing text columns share a single rhythm. */
+.frontispiece, .spread {
+  display: grid;
+  gap: var(--space-5);
+  align-items: start;
+}
+.frontispiece, .opening { align-items: center; }
+.frontispiece { padding-bottom: var(--section-gap); }
+.frontispiece .stack { max-width: 48ch; }
+.frontispiece h1 em { display: block; }
+.frontispiece img {
+  width: min(76%, 26rem);
+  justify-self: center;
+  border-radius: 50%;
+}
+.tagline { font: italic 500 var(--subhead)/1.2 var(--display); }
+.frontispiece .cluster { padding-top: var(--space-2); }
+.home .stack > a:not(.button) { display: inline-block; }
+.spread, .cycle { padding-block: var(--section-gap); }
+.spread + .spread, .cycle + .spread { border-top: 1px solid var(--rule); }
+.opening {
+  background: var(--paper);
+  padding: clamp(1rem, 4vw, 4rem);
+}
+
+/* Override these properties on each edition. All dimensions follow its width. */
+.hardcover {
+  --cloth: var(--wine);
+  --foil: color-mix(in srgb, var(--gold) 70%, var(--ivory));
+  --ribbon: var(--burgundy);
+  --title-size: 15cqi;
+  container-type: inline-size;
+  position: relative;
+  isolation: isolate;
+  width: min(88%, 20rem);
+  justify-self: center;
+  margin: 1rem 0 2.75rem;
+  transform: perspective(80rem) rotateY(-7deg) rotateZ(-2deg);
+}
+
+/* Back board, fore edge and bottom edge, in stacking order. */
+.hardcover::before {
+  content: "";
+  position: absolute;
+  inset: 3% -4% -3% 3%;
+  background: var(--cloth);
+  border-radius: 3% 1% 1% 3%;
+  box-shadow: 0 2cqi 3cqi #30170f38, 3cqi 6cqi 9cqi #30170f26;
+}
+.hardcover__pages {
+  position: absolute;
+  inset: 1% -3% -2.2% 2%;
+  background: repeating-linear-gradient(90deg, var(--ivory) 0 1px, #dec9a9 1px 2px);
+  clip-path: polygon(0 0, 97% 0, 100% 2%, 100% 100%, 2% 100%, 0 98%);
+  box-shadow: inset 0 0 4px #53321a80;
+}
+.hardcover__pages::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 3%;
+  background: repeating-linear-gradient(var(--ivory) 0 1px, #d3bc99 1px 2px);
+  clip-path: polygon(0 0, 96% 0, 100% 100%, 0 100%);
+}
+.hardcover__ribbon {
+  position: absolute;
+  bottom: -9%;
+  right: 15%;
+  width: 7%;
+  height: 12%;
+  background: linear-gradient(90deg, #0003, transparent 25% 75%, #0004), var(--ribbon);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+  transform: rotate(-5deg);
+}
+.hardcover__face {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 10% 10% 10% 17%;
+  color: var(--foil);
+  text-align: center;
+  text-shadow: 0 -1px 1px #210405, 0 1px 0 #ffffff30;
+  border-radius: 4cqi 1cqi 1cqi 4cqi;
+  background:
+    repeating-linear-gradient(90deg, #ffffff06 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(0deg, #0001 0 1px, transparent 1px 3px),
+    linear-gradient(125deg, #ffffff12, transparent 50%, #0002), var(--cloth);
+  box-shadow: inset 0 1px 2px #fff5, inset -1px -2px 3px #0006, 1px 2px 3px #21040580;
+}
+/* Rounded binding, two pairs of gilt bands and a recessed hinge. */
+.hardcover__face::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 9%;
+  border-radius: 4cqi 0 0 4cqi;
+  background:
+    linear-gradient(90deg, #0008, #fff2 27%, transparent 56%, #0007 85%, #fff2),
+    linear-gradient(transparent 12%, var(--foil) 12% 12.4%, transparent 12.4% 14%,
+      var(--foil) 14% 14.3%, transparent 14.3% 85.7%, var(--foil) 85.7% 86%,
+      transparent 86% 87.6%, var(--foil) 87.6% 88%, transparent 88%);
+}
+.hardcover__face::after {
+  content: "";
+  position: absolute;
+  inset: 4% 5% 4% 12%;
+  border: 1px solid;
+  outline: 1px solid var(--foil);
+  outline-offset: -5px;
+  box-shadow: inset 0 1px 1px #0006, 0 1px 1px #0006;
+}
+.hardcover__face :is(h2, .label, .divider) { color: inherit; }
+.hardcover__face h2 { font-size: var(--title-size); line-height: 1; }
+.hardcover__face .label { font-size: max(.625rem, 3.8cqi); }
+.hardcover__face .divider { width: 70%; }
+.hardcover__ornament { width: 38cqi; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .hardcover { transition: transform 300ms ease-out; }
+  .hardcover:hover { transform: perspective(80rem) translateY(-.4rem) rotateY(-4deg) rotateZ(-1deg); }
+}
+.cycle ol {
+  display: grid;
+  gap: var(--space-5);
+  padding: 0;
+  margin: var(--space-5) 0 0;
+  list-style: none;
+}
+.cycle li { border-top: 1px solid var(--gold); padding-top: var(--space-3); }
+.cycle h3 { margin-bottom: var(--space-2); }
+.cycle h3::before {
+  content: counter(list-item, decimal-leading-zero);
+  font: 500 var(--small) var(--ui);
+  margin-right: var(--space-3);
+}
+.invitation {
+  background: var(--burgundy);
+  color: var(--ivory);
+  text-align: center;
+  padding: var(--section-gap) var(--space-4);
+  outline: 1px solid var(--gold);
+  outline-offset: -.65rem;
+}
+.invitation :is(h2, .label) { color: inherit; }
+.invitation p { max-width: 46ch; margin-inline: auto; }
+.invitation .button { background: var(--ivory); color: var(--wine); }
+.invitation .button:hover { background: var(--wine); color: var(--paper); }
+
+@media (min-width: 48rem) {
+  .frontispiece { grid-template-columns: 1.2fr 1fr; }
+  .frontispiece img { width: min(95%, 26rem); }
+  .cycle ol { grid-template-columns: repeat(3, 1fr); }
+}
+/* Leave room for the longest section title without splitting a word. */
+@media (min-width: 60rem) {
+  .spread { grid-template-columns: 2fr 3fr; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .frontispiece img { animation: reveal 550ms ease-out; }
+  @keyframes reveal {
+    from { opacity: .75; transform: translateY(.4rem); }
+  }
+}

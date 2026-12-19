@@ -1,0 +1,22 @@
+[
+  {
+    "id": "chapter-2027-01",
+    "number": 1,
+    "title": "A New Chapter",
+    "month": "2027-01",
+    "genre": "Feel-good and reflective fiction",
+    "status": "upcoming",
+    "bookId": null,
+    "startDate": null,
+    "endDate": null,
+    "gathering": {
+      "status": "proposed",
+      "date": "2027-01-29",
+      "time": null,
+      "venue": null
+    },
+    "discussionTopics": [],
+    "meetings": [],
+    "feedbackUrl": null
+  }
+]

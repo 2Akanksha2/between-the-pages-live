@@ -1,0 +1,110 @@
+[
+  {
+    "id": "theme-2027-01",
+    "month": "2027-01",
+    "title": "A New Chapter",
+    "theme": "Feel-good and reflective fiction",
+    "status": "proposed",
+    "date": null,
+    "chapterId": "chapter-2027-01"
+  },
+  {
+    "id": "theme-2027-02",
+    "month": "2027-02",
+    "title": "Between Hearts",
+    "theme": "Romance and relationships",
+    "status": "proposed",
+    "date": null,
+    "chapterId": null
+  },
+  {
+    "id": "theme-2027-03",
+    "month": "2027-03",
+    "title": "Her Story",
+    "theme": "Women-centred literature",
+    "status": "proposed",
+    "date": null,
+    "chapterId": null
+  },
+  {
+    "id": "theme-2027-04",
+    "month": "2027-04",
+    "title": "Beyond Reality",
+    "theme": "Fantasy and mythology",
+    "status": "proposed",
+    "date": null,
+    "chapterId": null
+  },
+  {
+    "id": "theme-2027-05",
+    "month": "2027-05",
+    "title": "The Human Mind",
+    "theme": "Psychology and psychological fiction",
+    "status": "proposed",
+    "date": null,
+    "chapterId": null
+  },
+  {
+    "id": "theme-2027-06",
+    "month": "2027-06",
+    "title": "Pages of the Past",
+    "theme": "Historical fiction",
+    "status": "proposed",
+    "date": null,
+    "chapterId": null
+  },
+  {
+    "id": "theme-2027-07",
+    "month": "2027-07",
+    "title": "Somewhere Else",
+    "theme": "Adventure and travel",
+    "status": "proposed",
+    "date": null,
+    "chapterId": null
+  },
+  {
+    "id": "theme-2027-08",
+    "month": "2027-08",
+    "title": "Through Their Eyes",
+    "theme": "Memoirs and biographies",
+    "status": "proposed",
+    "date": null,
+    "chapterId": null
+  },
+  {
+    "id": "theme-2027-09",
+    "month": "2027-09",
+    "title": "Timeless Tales",
+    "theme": "Classic literature",
+    "status": "proposed",
+    "date": null,
+    "chapterId": null
+  },
+  {
+    "id": "theme-2027-10",
+    "month": "2027-10",
+    "title": "After Dark",
+    "theme": "Mystery, thriller and gothic fiction",
+    "status": "proposed",
+    "date": null,
+    "chapterId": null
+  },
+  {
+    "id": "theme-2027-11",
+    "month": "2027-11",
+    "title": "Around the World in Pages",
+    "theme": "International and translated literature",
+    "status": "proposed",
+    "date": null,
+    "chapterId": null
+  },
+  {
+    "id": "theme-2027-12",
+    "month": "2027-12",
+    "title": "A Cozy Beginning",
+    "theme": "Cozy fiction and magical realism",
+    "status": "proposed",
+    "date": null,
+    "chapterId": null
+  }
+]

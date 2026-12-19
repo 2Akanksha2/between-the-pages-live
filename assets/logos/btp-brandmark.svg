@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="#7B343D">
+  <title>Between the Pages</title>
+  <!-- Star and growing stem -->
+  <path fill="#C5A77D" d="M43 1C44 8 45 9 51 10C45 11 44 12 43 19C42 12 41 11 35 10C41 9 42 8 43 1Z"/>
+  <path d="M32 42Q33 25 23 13M30 26Q32 20 36 17" fill="none" stroke="#7B343D" stroke-width="2" stroke-linecap="round"/>
+  <path d="M27 19Q16 18 15 6Q27 8 27 19ZM31 32Q19 32 15 21Q26 21 31 32ZM30 25Q29 17 38 14Q38 22 30 25Z"/>
+  <path fill="#C5A77D" d="M32 35Q35 23 49 22Q44 34 32 35Z"/>
+  <!-- Open leaves, gilt page edges and boards -->
+  <g id="leaf">
+    <path d="M32 42Q23 31 8 30L4 47Q21 46 32 56Z"/>
+    <path d="M10 36Q22 37 29 46M9 41Q21 41 29 49" fill="none" stroke="#C5A77D" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M32 56Q22 48 3 49L1 54Q18 52 32 60Z"/>
+  </g>
+  <use href="#leaf" transform="translate(64 0) scale(-1 1)"/>
+  <path fill="#C5A77D" d="M31 42H33L32 56Z"/>
+</svg>

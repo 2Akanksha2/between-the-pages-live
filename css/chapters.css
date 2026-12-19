@@ -1,0 +1,48 @@
+.title-page em { display: inline; }
+#journal [hidden], #journal-status:empty { display: none; }
+#journal-status { text-align: center; }
+/* Reserve the opening spread until the featured chapter is resolved. */
+#journal-status.loading { min-height: 36rem; }
+#journal .folio:last-child { padding-bottom: var(--section-gap); }
+#featured .hardcover {
+  --cloth: var(--binding);
+  --foil: var(--gold);
+  --title-size: 13cqi;
+}
+#featured .hardcover__face {
+  background-color: color-mix(in srgb, var(--cloth), black 12%);
+  color: var(--paper);
+}
+#featured .hardcover__face::after, #featured .hardcover__ornament,
+#featured .divider { color: var(--gold); }
+#chapter-title { max-width: 9ch; font-style: italic; }
+.journal-list {
+  list-style: none;
+  padding: 0 0 0 var(--space-4);
+  margin: 0 0 0 var(--space-2);
+  border-left: 1px solid var(--gold);
+}
+.journal-list li { position: relative; padding-block: var(--space-2); }
+.journal-list li + li { margin-top: var(--space-4); }
+.journal-list li::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * var(--space-4) - .4rem);
+  top: .75rem;
+  width: .75rem;
+  height: .75rem;
+  border: 1px solid var(--gold);
+  transform: rotate(45deg);
+  background: var(--binding);
+}
+#journal details { padding-block: var(--space-3); border-bottom: 1px solid var(--rule); }
+#journal summary {
+  cursor: pointer;
+  min-height: 44px;
+  color: var(--burgundy);
+  font: 600 var(--subhead)/1.25 var(--display);
+}
+#journal summary:hover { color: var(--wine); }
+#journal details[open] summary { margin-bottom: var(--space-3); }
+#journal .meeting { border-left: 2px solid var(--gold); padding-left: var(--space-3); }
+#journal figure img { width: 100%; }

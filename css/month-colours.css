@@ -1,0 +1,13 @@
+/* Shared cloth palette for the calendar and reading journal. */
+:is(#themes, #journal) [data-month="1"] { --binding: #7B343D; }
+:is(#themes, #journal) [data-month="2"] { --binding: #975B64; }
+:is(#themes, #journal) [data-month="3"] { --binding: #694558; }
+:is(#themes, #journal) [data-month="4"] { --binding: #66765C; }
+:is(#themes, #journal) [data-month="5"] { --binding: #39483D; }
+:is(#themes, #journal) [data-month="6"] { --binding: #77734A; }
+:is(#themes, #journal) [data-month="7"] { --binding: #937244; }
+:is(#themes, #journal) [data-month="8"] { --binding: #A0644B; }
+:is(#themes, #journal) [data-month="9"] { --binding: #704638; }
+:is(#themes, #journal) [data-month="10"] { --binding: #303B4D; }
+:is(#themes, #journal) [data-month="11"] { --binding: #38565A; }
+:is(#themes, #journal) [data-month="12"] { --binding: #501117; }

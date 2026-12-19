@@ -1,0 +1,759 @@
+[
+  {
+    "id": "before-the-coffee-gets-cold",
+    "title": "Before the Coffee Gets Cold",
+    "author": "Toshikazu Kawaguchi",
+    "approxPages": 224,
+    "nominationMonth": "2027-01",
+    "nominationStatus": "proposed",
+    "recommended": false,
+    "genres": [
+      "Time travel"
+    ],
+    "cover": null,
+    "description": "A Tokyo café offers a brief visit to the past. Four customers must decide what to say before their coffee cools.",
+    "resources": []
+  },
+  {
+    "id": "days-at-the-morisaki-bookshop",
+    "title": "Days at the Morisaki Bookshop",
+    "author": "Satoshi Yagisawa",
+    "approxPages": 160,
+    "nominationMonth": "2027-01",
+    "nominationStatus": "proposed",
+    "recommended": false,
+    "genres": [
+      "Contemporary fiction"
+    ],
+    "cover": null,
+    "description": "After a painful breakup, Takako moves above her uncle’s secondhand bookshop and finds a new rhythm among its shelves.",
+    "resources": []
+  },
+  {
+    "id": "the-alchemist",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "approxPages": 160,
+    "nominationMonth": "2027-01",
+    "nominationStatus": "proposed",
+    "recommended": false,
+    "genres": [
+      "Fable"
+    ],
+    "cover": null,
+    "description": "A shepherd follows a recurring dream from Spain towards Egypt, learning to read the signs he meets along the way.",
+    "resources": []
+  },
+  {
+    "id": "the-little-prince",
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "approxPages": 96,
+    "nominationMonth": "2027-01",
+    "nominationStatus": "proposed",
+    "recommended": false,
+    "genres": [
+      "Fable"
+    ],
+    "cover": null,
+    "description": "A pilot stranded in the desert meets a traveller from a tiny planet whose questions turn adult certainties upside down.",
+    "resources": []
+  },
+  {
+    "id": "the-travelling-cat-chronicles",
+    "title": "The Travelling Cat Chronicles",
+    "author": "Hiro Arikawa",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Cozy fiction",
+    "genres": [
+      "Literary fiction"
+    ],
+    "cover": null,
+    "description": "Nana the cat narrates a journey across Japan as his owner visits old friends in search of a new home for him.",
+    "resources": []
+  },
+  {
+    "id": "what-you-are-looking-for-is-in-the-library",
+    "title": "What You Are Looking for Is in the Library",
+    "author": "Michiko Aoyama",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Cozy fiction",
+    "genres": [
+      "Contemporary fiction"
+    ],
+    "cover": null,
+    "description": "A Tokyo librarian’s unexpected reading suggestions give five visitors a way to rethink their working lives.",
+    "resources": []
+  },
+  {
+    "id": "the-midnight-library",
+    "title": "The Midnight Library",
+    "author": "Matt Haig",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Philosophical fiction",
+    "genres": [
+      "Fantasy"
+    ],
+    "cover": null,
+    "description": "Nora can step into lives she might have lived, but each alternative changes the meaning of her regrets.",
+    "resources": []
+  },
+  {
+    "id": "tuesdays-with-morrie",
+    "title": "Tuesdays with Morrie",
+    "author": "Mitch Albom",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Philosophical fiction",
+    "genres": [
+      "Memoir"
+    ],
+    "cover": null,
+    "description": "Albom returns to his former professor’s home for a series of Tuesday conversations about love, work and dying.",
+    "resources": []
+  },
+  {
+    "id": "the-five-people-you-meet-in-heaven",
+    "title": "The Five People You Meet in Heaven",
+    "author": "Mitch Albom",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Philosophical fiction",
+    "genres": [
+      "Fantasy"
+    ],
+    "cover": null,
+    "description": "After a fatal accident, an amusement park worker meets five people who reveal the reach of his everyday decisions.",
+    "resources": []
+  },
+  {
+    "id": "normal-people",
+    "title": "Normal People",
+    "author": "Sally Rooney",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Romance",
+    "genres": [
+      "Literary fiction"
+    ],
+    "cover": null,
+    "description": "Marianne and Connell keep finding each other as school gives way to university and their social positions shift.",
+    "resources": []
+  },
+  {
+    "id": "pride-and-prejudice",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Romance",
+    "genres": [
+      "Novel of manners"
+    ],
+    "cover": null,
+    "description": "Elizabeth Bennet tests her first impressions of Mr Darcy against the pressures of family, class and marriage.",
+    "resources": []
+  },
+  {
+    "id": "the-notebook",
+    "title": "The Notebook",
+    "author": "Nicholas Sparks",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Romance",
+    "genres": [
+      "Romance"
+    ],
+    "cover": null,
+    "description": "An old notebook preserves the story of Noah and Allie, whose summer romance is interrupted by years apart.",
+    "resources": []
+  },
+  {
+    "id": "little-women",
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Women-centred literature",
+    "genres": [
+      "Coming-of-age fiction"
+    ],
+    "cover": null,
+    "description": "The four March sisters pursue very different ambitions while sharing the work of keeping their household together.",
+    "resources": []
+  },
+  {
+    "id": "the-bell-jar",
+    "title": "The Bell Jar",
+    "author": "Sylvia Plath",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Women-centred literature",
+    "genres": [
+      "Autobiographical fiction"
+    ],
+    "cover": null,
+    "description": "A coveted summer in New York sharpens Esther Greenwood’s sense of estrangement as her mental health deteriorates.",
+    "resources": []
+  },
+  {
+    "id": "a-room-of-ones-own",
+    "title": "A Room of One’s Own",
+    "author": "Virginia Woolf",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Women-centred literature",
+    "genres": [
+      "Essay"
+    ],
+    "cover": null,
+    "description": "Woolf asks what money, time and private space have to do with who gets to write and be remembered.",
+    "resources": []
+  },
+  {
+    "id": "circe",
+    "title": "Circe",
+    "author": "Madeline Miller",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Fantasy",
+    "genres": [
+      "Mythological fiction"
+    ],
+    "cover": null,
+    "description": "Exiled to an island, Circe learns the possibilities of witchcraft and recounts familiar Greek myths from her own shore.",
+    "resources": []
+  },
+  {
+    "id": "the-hobbit",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Fantasy",
+    "genres": [
+      "Fantasy"
+    ],
+    "cover": null,
+    "description": "Bilbo Baggins leaves a comfortable home to help a company of dwarves recover treasure guarded by a dragon.",
+    "resources": []
+  },
+  {
+    "id": "the-ocean-at-the-end-of-the-lane",
+    "title": "The Ocean at the End of the Lane",
+    "author": "Neil Gaiman",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Fantasy",
+    "genres": [
+      "Fantasy"
+    ],
+    "cover": null,
+    "description": "A return to a childhood haunt brings back memories of a mysterious family and a pond that might be an ocean.",
+    "resources": []
+  },
+  {
+    "id": "flowers-for-algernon",
+    "title": "Flowers for Algernon",
+    "author": "Daniel Keyes",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Psychology",
+    "genres": [
+      "Science fiction"
+    ],
+    "cover": null,
+    "description": "Charlie’s progress reports trace the changing effects of an experiment first performed on a mouse named Algernon.",
+    "resources": []
+  },
+  {
+    "id": "the-silent-patient",
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Psychology",
+    "genres": [
+      "Psychological thriller"
+    ],
+    "cover": null,
+    "description": "A psychotherapist becomes intent on uncovering why a painter stopped speaking after her husband’s death.",
+    "resources": []
+  },
+  {
+    "id": "the-stranger",
+    "title": "The Stranger",
+    "author": "Albert Camus",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Psychology",
+    "genres": [
+      "Philosophical fiction"
+    ],
+    "cover": null,
+    "description": "On trial for a killing, Meursault discovers how much the court cares about his behaviour at his mother’s funeral.",
+    "resources": []
+  },
+  {
+    "id": "the-book-thief",
+    "title": "The Book Thief",
+    "author": "Markus Zusak",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Historical fiction",
+    "genres": [
+      "Historical fiction"
+    ],
+    "cover": null,
+    "description": "In Nazi Germany, Liesel collects stolen books and shares stories with the people sheltering around her.",
+    "resources": []
+  },
+  {
+    "id": "the-kite-runner",
+    "title": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Historical fiction",
+    "genres": [
+      "Historical fiction"
+    ],
+    "cover": null,
+    "description": "An Afghan writer living in California is called back to the consequences of a childhood betrayal in Kabul.",
+    "resources": []
+  },
+  {
+    "id": "the-nightingale",
+    "title": "The Nightingale",
+    "author": "Kristin Hannah",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Historical fiction",
+    "genres": [
+      "Historical fiction"
+    ],
+    "cover": null,
+    "description": "Two sisters in occupied France take different risks to protect others during the Second World War.",
+    "resources": []
+  },
+  {
+    "id": "the-beach",
+    "title": "The Beach",
+    "author": "Alex Garland",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Adventure",
+    "genres": [
+      "Adventure fiction"
+    ],
+    "cover": null,
+    "description": "A traveller follows a map to an isolated Thai beach where a secret community guards its idea of paradise.",
+    "resources": []
+  },
+  {
+    "id": "into-the-wild",
+    "title": "Into the Wild",
+    "author": "Jon Krakauer",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Adventure",
+    "genres": [
+      "Narrative nonfiction"
+    ],
+    "cover": null,
+    "description": "Krakauer retraces Christopher McCandless’s travels and investigates the choices that led him into the Alaskan wilderness.",
+    "resources": []
+  },
+  {
+    "id": "around-the-world-in-eighty-days",
+    "title": "Around the World in Eighty Days",
+    "author": "Jules Verne",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Adventure",
+    "genres": [
+      "Adventure fiction"
+    ],
+    "cover": null,
+    "description": "Phileas Fogg stakes a fortune on a timetable and sets off with Passepartout to circle the globe.",
+    "resources": []
+  },
+  {
+    "id": "educated",
+    "title": "Educated",
+    "author": "Tara Westover",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Memoirs",
+    "genres": [
+      "Memoir"
+    ],
+    "cover": null,
+    "description": "Westover recounts the distance between her isolated Idaho upbringing and the classrooms where she began to question family history.",
+    "resources": []
+  },
+  {
+    "id": "when-breath-becomes-air",
+    "title": "When Breath Becomes Air",
+    "author": "Paul Kalanithi",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Memoirs",
+    "genres": [
+      "Memoir"
+    ],
+    "cover": null,
+    "description": "A neurosurgeon facing lung cancer writes about the shift from treating patients to deciding how to spend his own remaining time.",
+    "resources": []
+  },
+  {
+    "id": "becoming",
+    "title": "Becoming",
+    "author": "Michelle Obama",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Memoirs",
+    "genres": [
+      "Memoir"
+    ],
+    "cover": null,
+    "description": "Obama traces the choices that carried her from Chicago’s South Side through law, family life and the White House.",
+    "resources": []
+  },
+  {
+    "id": "jane-eyre",
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Classics",
+    "genres": [
+      "Gothic fiction"
+    ],
+    "cover": null,
+    "description": "A governess’s attachment to Thornfield Hall and its owner tests the independence she fought to gain.",
+    "resources": []
+  },
+  {
+    "id": "the-great-gatsby",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Classics",
+    "genres": [
+      "Literary fiction"
+    ],
+    "cover": null,
+    "description": "Nick Carraway watches his neighbour build a dazzling social world around the hope of recovering a lost relationship.",
+    "resources": []
+  },
+  {
+    "id": "the-picture-of-dorian-gray",
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Classics",
+    "genres": [
+      "Gothic fiction"
+    ],
+    "cover": null,
+    "description": "Dorian remains outwardly young while a hidden portrait bears the marks of his choices.",
+    "resources": []
+  },
+  {
+    "id": "white-nights",
+    "title": "White Nights",
+    "author": "Fyodor Dostoevsky",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Classics",
+    "genres": [
+      "Short fiction"
+    ],
+    "cover": null,
+    "description": "A lonely dreamer meets a young woman on a St Petersburg bridge and imagines a future over four nights.",
+    "resources": []
+  },
+  {
+    "id": "the-metamorphosis",
+    "title": "The Metamorphosis",
+    "author": "Franz Kafka",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Classics",
+    "genres": [
+      "Novella"
+    ],
+    "cover": null,
+    "description": "Gregor Samsa wakes transformed into a strange creature, leaving his family to reconsider their dependence on him.",
+    "resources": []
+  },
+  {
+    "id": "animal-farm",
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Classics",
+    "genres": [
+      "Political satire"
+    ],
+    "cover": null,
+    "description": "The animals overthrow their farmer, only to watch their new leaders rewrite the rules of equality.",
+    "resources": []
+  },
+  {
+    "id": "and-then-there-were-none",
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Mystery",
+    "genres": [
+      "Mystery"
+    ],
+    "cover": null,
+    "description": "Ten strangers arrive on an island where a recorded accusation turns a private gathering into a deadly puzzle.",
+    "resources": []
+  },
+  {
+    "id": "rebecca",
+    "title": "Rebecca",
+    "author": "Daphne du Maurier",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Mystery",
+    "genres": [
+      "Gothic fiction"
+    ],
+    "cover": null,
+    "description": "A young bride arrives at Manderley to find that her husband’s first wife still sets the terms of household life.",
+    "resources": []
+  },
+  {
+    "id": "dracula",
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Mystery",
+    "genres": [
+      "Gothic horror"
+    ],
+    "cover": null,
+    "description": "Letters, diaries and other records piece together a group’s pursuit of a vampire from Transylvania.",
+    "resources": []
+  },
+  {
+    "id": "the-murder-of-roger-ackroyd",
+    "title": "The Murder of Roger Ackroyd",
+    "author": "Agatha Christie",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Mystery",
+    "genres": [
+      "Mystery"
+    ],
+    "cover": null,
+    "description": "A village doctor chronicles Hercule Poirot’s investigation into the murder of a wealthy neighbour.",
+    "resources": []
+  },
+  {
+    "id": "the-guest-list",
+    "title": "The Guest List",
+    "author": "Lucy Foley",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Mystery",
+    "genres": [
+      "Mystery"
+    ],
+    "cover": null,
+    "description": "A wedding on a remote Irish island brings old grievances into the open as the guests face a death.",
+    "resources": []
+  },
+  {
+    "id": "the-vegetarian",
+    "title": "The Vegetarian",
+    "author": "Han Kang",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "International literature",
+    "genres": [
+      "Literary fiction"
+    ],
+    "cover": null,
+    "description": "Yeong-hye’s decision to stop eating meat exposes the demands her family places on her body and choices.",
+    "resources": []
+  },
+  {
+    "id": "the-white-tiger",
+    "title": "The White Tiger",
+    "author": "Aravind Adiga",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "International literature",
+    "genres": [
+      "Satire"
+    ],
+    "cover": null,
+    "description": "In letters to a visiting dignitary, Balram describes the cost of his rise from village poverty to business ownership.",
+    "resources": []
+  },
+  {
+    "id": "being-mortal",
+    "title": "Being Mortal",
+    "author": "Atul Gawande",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Medicine and humanity",
+    "genres": [
+      "Medical nonfiction"
+    ],
+    "cover": null,
+    "description": "Gawande examines how families and clinicians can make room for a person’s priorities as independence declines.",
+    "resources": []
+  },
+  {
+    "id": "the-death-of-ivan-ilyich",
+    "title": "The Death of Ivan Ilyich",
+    "author": "Leo Tolstoy",
+    "approxPages": null,
+    "nominationMonth": null,
+    "nominationStatus": null,
+    "recommended": true,
+    "curatedBy": "founder",
+    "collection": "Medicine and humanity",
+    "genres": [
+      "Novella"
+    ],
+    "cover": null,
+    "description": "A judge facing a terminal illness begins to question the standards by which he measured a successful life.",
+    "resources": []
+  }
+]

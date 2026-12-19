@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Recommendations and Nominations | Between the Pages</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/logos/btp-brandmark.svg">
+  <meta name="description" content="Browse the founder’s book recommendations and proposed January nominations. Search the Between the Pages bookshelf by title, author or genre.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://2akanksha2.github.io/between-the-pages-live/bookshelf.html">
+  <meta property="og:url" content="https://2akanksha2.github.io/between-the-pages-live/bookshelf.html">
+  <meta property="og:image" content="https://2akanksha2.github.io/between-the-pages-live/assets/images/btp-social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Between the Pages open-book seal and the words Beyond textbooks, into stories.">
+  <meta name="twitter:image" content="https://2akanksha2.github.io/between-the-pages-live/assets/images/btp-social.png">
+  <meta name="twitter:image:alt" content="Between the Pages open-book seal and the words Beyond textbooks, into stories.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Between the Pages">
+  <meta property="og:title" content="Book Recommendations and Nominations | Between the Pages">
+  <meta property="og:description" content="Browse the founder’s book recommendations and proposed January nominations. Search the Between the Pages bookshelf by title, author or genre.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Book Recommendations and Nominations | Between the Pages">
+  <meta name="twitter:description" content="Browse the founder’s book recommendations and proposed January nominations. Search the Between the Pages bookshelf by title, author or genre.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Book Recommendations and Nominations | Between the Pages",
+    "description": "Browse the founder’s book recommendations and proposed January nominations. Search the Between the Pages bookshelf by title, author or genre.",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Between the Pages",
+      "url": "https://2akanksha2.github.io/between-the-pages-live/"
+    },
+    "url": "https://2akanksha2.github.io/between-the-pages-live/bookshelf.html"
+  }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/bookshelf.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/bookshelf.js" defer blocking="render"></script>
+</head>
+<body>
+  <a class="skip-link button" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container masthead">
+      <a class="wordmark" href="index.html">
+        <img src="assets/logos/btp-brandmark.svg" width="44" height="44" alt="">
+        <span>Between <em>the Pages</em></span>
+      </a>
+      <button class="menu-toggle button button--outline" type="button" hidden
+              aria-controls="primary-nav" aria-expanded="false">Menu</button>
+      <nav id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="current-read.html">Current Read</a></li>
+          <li><a href="bookshelf.html" aria-current="page">Bookshelf</a></li>
+          <li><a href="chapters.html">Our Chapters</a></li>
+          <li><a href="join.html" class="button">Join Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <div class="shelf-intro stack">
+      <h1>The <em>Bookshelf</em></h1>
+      <p>Find a familiar author, follow a nomination or discover a story to read next.</p>
+    </div>
+    <div class="divider" aria-hidden="true">✦</div>
+
+    <form id="catalogue" role="search" aria-label="Bookshelf" hidden>
+      <div class="controls">
+        <label>Search by title or author
+          <input id="query" type="search" placeholder="Try a title or author’s name">
+        </label>
+        <label>Genre
+          <select id="genre"><option value="">All genres</option></select>
+        </label>
+        <label>Sort by
+          <select id="sort">
+            <option value="title">Title · A–Z</option>
+            <option value="author">Author · A–Z</option>
+          </select>
+        </label>
+      </div>
+      <fieldset class="categories">
+        <legend class="caption">Collection</legend>
+        <div class="cluster">
+          <label><input type="radio" name="category" value="all" checked> All Books</label>
+          <label><input type="radio" name="category" value="monthly"> Monthly Reads</label>
+          <label><input type="radio" name="category" value="nominated"> Nominations</label>
+          <label><input type="radio" name="category" value="recommended"> Recommendations</label>
+        </div>
+      </fieldset>
+    </form>
+
+    <div class="shelf-status cluster">
+      <p id="result" class="caption" role="status" aria-atomic="true">The bookshelf script is unavailable. Refresh to try again.</p>
+      <button id="clear" type="button" hidden>Clear filters</button>
+    </div>
+    <noscript>Enable JavaScript to browse and filter the collection. You can also <a href="current-read.html">read the proposed January shortlist</a>.</noscript>
+    <ul id="volumes" aria-label="Books"></ul>
+
+    <dialog id="details" aria-labelledby="book-title">
+      <form method="dialog"><button class="button button--outline" autofocus>Close</button></form>
+      <div class="stack">
+        <h2 id="book-title"></h2>
+        <div id="book-info" class="stack"></div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="divider" aria-hidden="true">✦</div>
+      <div class="footer-row">
+        <div>
+          <p class="wordmark">Between <em>the Pages</em></p>
+          <p class="caption">Beyond textbooks, into stories.</p>
+        </div>
+        <div class="cluster">
+          <a class="button button--outline" href="about.html">About</a>
+          <a class="button" href="join.html">Join Us</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
